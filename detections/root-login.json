@@ -1,0 +1,15 @@
+{
+  "rule_name": "Root Account Usage",
+  "description": "Detects usage of the AWS root account, which is a critical security risk.",
+  "index": ["cloudtrail*"],
+  "query": {
+    "match": {
+      "userIdentity.type": "Root"
+    }
+  },
+  "severity": "critical",
+  "risk_score": 95,
+  "references": [
+    "https://attack.mitre.org/techniques/T1078/"
+  ]
+}

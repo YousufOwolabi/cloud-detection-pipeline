@@ -1,0 +1,23 @@
+{
+  "eventVersion": "1.08",
+  "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAEXAMPLEID",
+    "arn": "arn:aws:iam::123456789012:user/Alice",
+    "accountId": "123456789012",
+    "userName": "Alice"
+  },
+  "eventTime": "2024-07-21T21:05:58Z",
+  "eventSource": "signin.amazonaws.com",
+  "eventName": "ConsoleLogin",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "205.251.233.176",
+  "userAgent": "Mozilla/5.0",
+  "requestParameters": null,
+  "responseElements": {
+    "ConsoleLogin": "Success"
+  },
+  "eventID": "1111aaaa-bbbb-cccc-dddd-2222eeeeffff",
+  "eventType": "AwsConsoleSignIn",
+  "recipientAccountId": "123456789012"
+}

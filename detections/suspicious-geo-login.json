@@ -1,0 +1,18 @@
+{
+  "rule_name": "Suspicious Geo Login",
+  "description": "Detects when a user logs in from an unusual country or suspicious IP range.",
+  "index": ["cloudtrail*"],
+  "query": {
+    "bool": {
+      "must": [
+        { "match": { "eventName": "ConsoleLogin" }},
+        { "terms": { "sourceIPAddress": ["185.123.45.67", "193.200.30.88"] }}
+      ]
+    }
+  },
+  "severity": "medium",
+  "risk_score": 70,
+  "references": [
+    "https://attack.mitre.org/techniques/T1078/003/"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "eventVersion": "1.08",
+  "userIdentity": {
+    "type": "IAMUser",
+    "userName": "Charlie",
+    "arn": "arn:aws:iam::123456789012:user/Charlie"
+  },
+  "eventTime": "2025-09-09T11:00:00Z",
+  "eventSource": "s3.amazonaws.com",
+  "eventName": "PutBucketAcl",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "198.51.100.22",
+  "userAgent": "aws-sdk-java/1.11.100",
+  "requestParameters": {
+    "bucketName": "sensitive-data-bucket",
+    "x-amz-acl": "public-read"
+  },
+  "eventID": "s3-public-0001",
+  "eventType": "AwsApiCall"
+}

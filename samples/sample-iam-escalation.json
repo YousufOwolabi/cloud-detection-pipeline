@@ -1,0 +1,24 @@
+{
+  "eventVersion": "1.08",
+  "userIdentity": {
+    "type": "IAMUser",
+    "principalId": "AIDAEXAMPLEID2",
+    "arn": "arn:aws:iam::123456789012:user/Bob",
+    "accountId": "123456789012",
+    "userName": "Bob"
+  },
+  "eventTime": "2025-09-09T10:22:33Z",
+  "eventSource": "iam.amazonaws.com",
+  "eventName": "AttachUserPolicy",
+  "awsRegion": "us-east-1",
+  "sourceIPAddress": "198.51.100.10",
+  "userAgent": "aws-cli/2.0",
+  "requestParameters": {
+    "userName": "Bob",
+    "policyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+  },
+  "responseElements": null,
+  "eventID": "aaaa1111-bbbb-2222-cccc-3333dddd4444",
+  "eventType": "AwsApiCall",
+  "recipientAccountId": "123456789012"
+}

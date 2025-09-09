@@ -1,0 +1,18 @@
+{
+  "rule_name": "Public S3 Bucket Creation",
+  "description": "Detects when an S3 bucket is created with public access control.",
+  "index": ["cloudtrail*"],
+  "query": {
+    "bool": {
+      "must": [
+        { "match": { "eventName": "PutBucketAcl" }},
+        { "match": { "requestParameters.x-amz-acl": "public-read" }}
+      ]
+    }
+  },
+  "severity": "high",
+  "risk_score": 85,
+  "references": [
+    "https://attack.mitre.org/techniques/T1530/"
+  ]
+}

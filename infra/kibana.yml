@@ -1,0 +1,8 @@
+server.name: kibana
+server.host: "0"
+elasticsearch.hosts: [ "http://elasticsearch:9200" ]
+
+# Encryption keys required for alerting & detections
+xpack.encryptedSavedObjects.encryptionKey: "3f1ff5a96cf4dc0e6899691e148ad0fc9c53490613fff9119472e1dd17255370"
+xpack.reporting.encryptionKey: "2929989ef47f1035000c681a801dbed426cce56ede4310b8f78c158cc5dfe02f"
+xpack.security.encryptionKey: "4ad8854925d029e937dadcc59eb3523fd3f08c55bcb6511d9fc05dcf31a71f00"
